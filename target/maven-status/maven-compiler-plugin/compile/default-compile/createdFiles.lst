@@ -1,0 +1,6 @@
+modelo\conexion.class
+controlador\StockServlet.class
+controlador\ProveedoresServlet.class
+modelo\TestConexion.class
+controlador\InventarioServlet.class
+controlador\VentasServlet.class
